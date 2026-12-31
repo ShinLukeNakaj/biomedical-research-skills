@@ -18,6 +18,14 @@
 3. 例：「考察を一次資料に基づいて改訂。数値、解析順、承認済みの表現を維持し、変更案のみ提示。」
 4. 研究者自身が出力を必ず確認する。
 
+### 使用例（Usage examples）
+
+4つのスキルを連携させ、医学原著論文を改訂するためのプロンプトを用意しました。資料や編集範囲を指定してから、コピーして利用してください。
+
+- [詳細プロンプト（日本語）](USAGE.ja.md)
+- [Full revision prompt (English)](USAGE.en.md)
+- [代表的な執筆参考資料 / Selected writing resources](REFERENCES.md)
+
 各SKILL.mdは単独で利用できます。実行に特定の有料APIや外部コードは不要ですが、実際の資料取得・編集・独立検証には、利用環境に応じた機能と権限が必要です。
 
 ## 注意
@@ -29,6 +37,8 @@
 ## English
 
 Four standalone AI instruction documents for biomedical manuscript writing and revision, peer review, response-to-reviewers reconciliation, and submission preflight checks. They emphasize primary-source support, scientific fidelity, precise and natural academic English, explicit uncertainty, and independent review when possible. The instructions are written in Japanese and can be used with compatible AI agents regardless of manuscript language.
+
+For a copy-ready example that combines the four skills, see the [English revision prompt](USAGE.en.md) or its [Japanese version](USAGE.ja.md). See also [selected writing resources](REFERENCES.md).
 
 Use only material you are authorized to share with your chosen AI system. Verify all outputs yourself. This is a research-assistance preview, not a validated automated peer-review system or a substitute for scientific judgment.
 
