@@ -41,3 +41,14 @@ First propose a revision plan. Begin the revision only after the author approves
 ```
 
 Scores are diagnostic aids, not validated measures of manuscript quality. Disclose any limitations in source access or available editing and review capabilities. For a comments-only review, specify: "Add comments only; do not change the manuscript text."
+
+
+## Optional instructions: central claim, limitations, and abbreviations
+
+Add the following to the prompt where relevant.
+
+```text
+Before drafting, specify the author’s intended central claim in one sentence: [insert]. If not yet decided, establish it with the author.
+In the Discussion, link each limitation to the conclusion it qualifies and specify its implications for precision, validity, or generalizability. Do not assume the direction of bias without supporting evidence.
+Before submission, search the abstract, main text, standalone figure and table legends, and supplements for abbreviation definitions, first use, redefinitions, and inconsistent forms. Recognize legitimate exceptions and do not apply indiscriminate replacements.
+```
